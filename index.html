@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nike Store - Just Do It</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Иконки -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Шрифты: Inter для текста, Oswald для заголовков -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Oswald:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Навигация -->
+    <header class="header">
+      <div class="container header__container">
+        <a href="#" class="logo">NIKE<span class="dot">.</span></a>
+        <nav class="nav">
+          <ul class="nav__list">
+            <li><a href="#hero" class="nav__link">Новинки</a></li>
+            <li><a href="#catalog" class="nav__link">Мужчинам</a></li>
+            <li><a href="#catalog" class="nav__link">Женщинам</a></li>
+            <li><a href="#about" class="nav__link">Спорт</a></li>
+          </ul>
+        </nav>
+        <div class="header__actions">
+          <div class="cart-icon" id="cartBtn">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span class="cart-count" id="cartCount">0</span>
+          </div>
+          <div class="burger-menu">
+            <i class="fa-solid fa-bars"></i>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="hero" class="hero">
+        <div class="hero__bg"></div>
+        <div class="container hero__content fade-in-up">
+          <span class="hero__tag">Новая Коллекция 2026</span>
+          <h1 class="hero__title">
+            AIR MAX <br />
+            PULSE
+          </h1>
+          <p class="hero__subtitle">
+            Превзойди свои ожидания. Комфорт, который меняет правила игры.
+          </p>
+          <div class="hero__buttons">
+            <a href="#catalog" class="btn btn--primary">Купить сейчас</a>
+            <a href="#about" class="btn btn--text"
+              >Узнать больше <i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Преимущества (бегущая строка или сетка) -->
+      <section class="features-bar">
+        <div class="container features-grid">
+          <div class="feature-item">
+            <i class="fa-solid fa-truck-fast"></i>
+            <span>Бесплатная доставка от 10 000 ₽</span>
+          </div>
+          <div class="feature-item">
+            <i class="fa-solid fa-rotate-left"></i>
+            <span>30 дней на возврат</span>
+          </div>
+          <div class="feature-item">
+            <i class="fa-solid fa-shield-halved"></i>
+            <span>Официальная гарантия</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Каталог -->
+      <section id="catalog" class="catalog section">
+        <div class="container">
+          <div class="section__header">
+            <h2 class="section__title">Тренды сезона</h2>
+            <a href="#" class="view-all"
+              >Смотреть все <i class="fa-solid fa-chevron-right"></i
+            ></a>
+          </div>
+
+          <div class="products-grid">
+            <!-- Карточка 1 -->
+            <article class="product-card fade-in">
+              <div class="product-card__badge">NEW</div>
+              <div class="product-card__image-wrapper">
+                <img
+                  src="https://placehold.co/400x400/f5f5f5/111?text=Air+Max+90"
+                  alt="Nike Air Max 90"
+                />
+                <button
+                  class="add-to-cart-btn add-to-cart"
+                  data-id="1"
+                  data-name="Nike Air Max 90"
+                  data-price="12990"
+                >
+                  <i class="fa-solid fa-plus"></i>
+                </button>
+              </div>
+              <div class="product-card__info">
+                <div class="product-category">Мужская обувь</div>
+                <h3 class="product-card__title">Nike Air Max 90</h3>
+                <div class="product-price">12 990 ₽</div>
+              </div>
+            </article>
+
+            <!-- Карточка 2 -->
+            <article class="product-card fade-in">
+              <div class="product-card__image-wrapper">
+                <img
+                  src="https://placehold.co/400x400/f5f5f5/111?text=Jordan+1"
+                  alt="Air Jordan 1"
+                />
+                <button
+                  class="add-to-cart-btn add-to-cart"
+                  data-id="2"
+                  data-name="Air Jordan 1 Mid"
+                  data-price="15490"
+                >
+                  <i class="fa-solid fa-plus"></i>
+                </button>
+              </div>
+              <div class="product-card__info">
+                <div class="product-category">Баскетбол</div>
+                <h3 class="product-card__title">Air Jordan 1 Mid</h3>
+                <div class="product-price">15 490 ₽</div>
+              </div>
+            </article>
+
+            <!-- Карточка 3 -->
+            <article class="product-card fade-in">
+              <div class="product-card__badge sale">SALE</div>
+              <div class="product-card__image-wrapper">
+                <img
+                  src="https://placehold.co/400x400/f5f5f5/111?text=Pegasus+40"
+                  alt="Nike Pegasus"
+                />
+                <button
+                  class="add-to-cart-btn add-to-cart"
+                  data-id="3"
+                  data-name="Nike Pegasus 40"
+                  data-price="10990"
+                >
+                  <i class="fa-solid fa-plus"></i>
+                </button>
+              </div>
+              <div class="product-card__info">
+                <div class="product-category">Бег</div>
+                <h3 class="product-card__title">Nike Pegasus 40</h3>
+                <div class="product-price">
+                  <span class="old-price">13 990 ₽</span> 10 990 ₽
+                </div>
+              </div>
+            </article>
+
+            <!-- Карточка 4 -->
+            <article class="product-card fade-in">
+              <div class="product-card__image-wrapper">
+                <img
+                  src="https://placehold.co/400x400/f5f5f5/111?text=Dunk+Low"
+                  alt="Nike Dunk"
+                />
+                <button
+                  class="add-to-cart-btn add-to-cart"
+                  data-id="4"
+                  data-name="Nike Dunk Low Retro"
+                  data-price="11490"
+                >
+                  <i class="fa-solid fa-plus"></i>
+                </button>
+              </div>
+              <div class="product-card__info">
+                <div class="product-category">Lifestyle</div>
+                <h3 class="product-card__title">Nike Dunk Low Retro</h3>
+                <div class="product-price">11 490 ₽</div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Промо блок -->
+      <section id="about" class="promo section">
+        <div class="container promo__container">
+          <div class="promo__content fade-in-left">
+            <h2 class="section__title">NIKE MEMBER</h2>
+            <p>
+              Стань участником клуба Nike и получи доступ к эксклюзивным
+              моделям, персональным тренировкам и специальным предложениям.
+            </p>
+            <ul class="check-list">
+              <li>Бесплатная доставка для участников</li>
+              <li>Доступ к секретным дропам</li>
+              <li>Персональные рекомендации</li>
+            </ul>
+            <button class="btn btn--black">Присоединиться</button>
+          </div>
+          <div class="promo__image fade-in-right">
+            <img
+              src="https://placehold.co/600x700/111/fff?text=Member+Access"
+              alt="Nike Member"
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer__top">
+        <div class="footer__col">
+          <h4>Помощь</h4>
+          <ul>
+            <li><a href="#">Статус заказа</a></li>
+            <li><a href="#">Доставка и возврат</a></li>
+            <li><a href="#">Способы оплаты</a></li>
+            <li><a href="#">Связаться с нами</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>О Nike</h4>
+          <ul>
+            <li><a href="#">Новости</a></li>
+            <li><a href="#">Карьера</a></li>
+            <li><a href="#">Инвесторам</a></li>
+            <li><a href="#">Экологичность</a></li>
+          </ul>
+        </div>
+        <div class="footer__col newsletter">
+          <h4>Подпишись на рассылку</h4>
+          <p>Будь в курсе всех новинок и акций.</p>
+          <form id="subscribeForm" class="subscribe-form">
+            <input type="email" placeholder="Email адрес" required />
+            <button type="submit">
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </form>
+          <p id="formMessage" class="form-message"></p>
+        </div>
+      </div>
+      <div class="container footer__bottom">
+        <div class="copyright">© 2026 Nike, Inc. Все права защищены</div>
+        <div class="socials">
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Корзина (Modal) -->
+    <div class="cart-overlay" id="cartModal">
+      <div class="cart-sidebar">
+        <div class="cart-header">
+          <h2>Ваша корзина</h2>
+          <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-body" id="cartItems">
+          <div class="empty-cart">
+            <i class="fa-solid fa-basket-shopping"></i>
+            <p>В корзине пока пусто</p>
+          </div>
+        </div>
+        <div class="cart-footer">
+          <div class="cart-total">
+            <span>Итого</span>
+            <span id="cartTotal">0 ₽</span>
+          </div>
+          <button class="btn btn--primary btn--full">Оформить заказ</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
